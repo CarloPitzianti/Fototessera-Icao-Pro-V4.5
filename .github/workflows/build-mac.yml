@@ -5,8 +5,7 @@ on:
 
 jobs:
   build-macos:
-    runs-on: macos-26
-
+    runs-on: macos-15
     env:
       MACOSX_DEPLOYMENT_TARGET: "13.0"
 
@@ -14,10 +13,10 @@ jobs:
       - name: Scarica il codice del repository
         uses: actions/checkout@v4
 
-      - name: Configura Python 3.11 (Universal2)
+      - name: Configura Python 3.12
         uses: actions/setup-python@v5
         with:
-          python-version: "3.11"
+          python-version: "3.12"
 
       - name: Scarica il modello AI u2net_human_seg
         run: |
